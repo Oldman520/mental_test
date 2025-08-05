@@ -1,0 +1,208 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+    <title>Kider - Preschool Website Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Inter:wght@600&family=Lobster+Two:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+	<!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script> -->
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+	<link href="css/mental_test.css" rel="stylesheet">
+</head>
+
+<body>
+	  <!---起始畫面------------------------->
+	  
+	  
+
+	  <div class="container-xxl  view view-ani"  >
+		<div class="row d-flex  ms-md-5 pt-5 ">
+			<div class="col-md-9 ">
+				<h1 class="q-setting display-4 text-center text-sm-start mt-5 text-ani-1"  >新廢復甦 ComeAlive</h1>
+				<p class="article text-ani-2 ">
+					學業與工作兩方夾擊 網路蓬勃發展資訊量爆炸
+					<br>新世代的壓力四方八面而來 精神不繼昏昏欲睡
+				</p>
+				
+				<p class="article text-ani-3 " >
+					好喪好廢好想躺平 需要紓壓卻阮囊羞澀 ?
+				</p>
+				
+				<p class="article text-ani-4">
+					你適合怎樣的耍廢姿勢?
+				</p>
+			</div>
+			
+			<div class="col-md-3 text-center img-ani " >
+				
+						<img src="img/FlyingPig.gif" alt="" class="img-fluid  ">
+					
+				
+			</div>
+			<div class="row text-center text-sm-start btn-ani"style="display:none;">
+				<div class="col-md-6 ">
+					<div class="btn btn-primary rounded-pill px-5 py-3" id="bustart">開始測驗</div>
+					<div class="btn btn-dark rounded-pill px-5 py-3 ms-2  btn-m"><a href="index.html" class="text-white">回首頁</a></div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- 測驗中 -->
+	<div class="container-xxl view  " >
+		<div class="row  ms-md-5 pt-5">
+			<div class="col-md-9 ">
+				<h1 class="q-setting display-1  mt-5" id="question" ></h1>
+				<div class="row">
+					<div class="col-md-4 d-flex flex-column align-items-sm-start" id="exam">
+						
+					</div>
+				</div>
+			</div>
+			<div class="col-md-3 text-center  ">
+				
+				<img src="img/FlyingPig.gif" alt="" class="img-fluid ">
+				
+		
+			</div>
+			
+			<div class="row mt-5">
+				<div class="col-12 text-center text-sm-start">
+					<div class="mx-auto">
+						<button class="btn btn-light text-primary border-primary rounded mb-2" id="btnPrev">上一題</button>
+						<span class="fs-3 ">/</span>
+						<button class="btn btn-primary text-white rounded mb-2" id="btnNext">下一題</button>
+					</div>
+				</div>
+			</div>
+			
+		</div>
+	</div>
+		
+	<!-- 結束畫面 -->
+	<div class="container-xxl view view-ani-2">
+		<div class="row ">
+			<h1 class="q-setting text-center display-4 mt-5">
+				測驗結束!
+			</h1>
+			<p class="text-center text-dark mt-2 fs-1">
+				你的測驗結果是....
+			</p>
+		</div>
+		<div class="row">
+			<div class="col-md-6 mx-auto">
+				<div>
+					<canvas id="chart"style="width:500px;height:500px"></canvas>
+				</div>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-md-6 mx-auto">
+				<div class="row mt-5 ">
+					<div class="row">
+						<p class="fs-5 ">
+							你的<span style="color:#ea5043;font-family:'blackhansans regular';">宅宅型</span>指數為<span style="color:#ea5043;font-family:'blackhansans regular';"class="score"></span>
+							如果你是宅宅型玩家,可以到:
+							
+							<a href="inside.html" class=" btn py-lg-2 px-lg-4 rounded-pill ms-2 a-hover d-inline-block" >在家廢</a>
+							
+							
+						</p>
+						
+					</div>
+						
+						
+					
+					
+				</div>
+				<div class="row mt-2">
+					<div class="row">
+						<p class="fs-5 ">
+							你的<span style="color:#56a8b8;">戶外型</span>指數為<span style="color:#56a8b8;font-family:'blackhansans regular';"class="score"></span>
+							如果你是戶外型玩家,可以到:
+							
+								 <a href="outside.html" class="btn  py-lg-2 px-lg-4 rounded-pill  ms-2 a-hover  d-inline-block"  >廢活量</a>
+							
+						</p>
+						
+					</div>
+					
+					
+				</div>
+				<div class="row mt-2">
+					<div class="row">
+						<p class="fs-5 ">
+							你的<span style="color:#053860;">旅遊型</span>指數為<span style="color:#053860;font-family:'blackhansans regular';"class="score"></span>
+							如果你是戶外型玩家,可以到:
+							
+							<a href="travel.html" class="btn btn-primary py-lg-2 px-lg-4 rounded-pill ms-2 a-hover d-inline-block"  href="travel.html">新廢之旅</a>
+							
+						</p>
+						
+					</div>
+					
+					
+				</div>
+				<div class="row mt-2 mb-5">
+					<div class="text-center">
+						<a class="btn btn-primary rounded-pill px-5 py-2" id="again">重新測驗</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+	</div>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	  
+	
+	
+	<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+	<script  src="lib/mentaltest/mental_test copy 4.js"></script>
+	
+
+    <!-- Template Javascript -->
+    <!-- <script src="js/main.js"></script> -->
+	
+	
+</body>
+</html>
